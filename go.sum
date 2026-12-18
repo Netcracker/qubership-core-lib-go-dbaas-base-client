@@ -6,6 +6,8 @@ github.com/MicahParks/jwkset v0.11.5 h1:ZyJdQj8fZiTHjOX1aDDw0d8Fw6qGkTle12r9LPeo
 github.com/MicahParks/jwkset v0.11.5/go.mod h1:U2oRhRaLgDCLjtpGL2GseNKGmZtLs/3O7p+OZaL5vo0=
 github.com/MicahParks/jwkset v0.12.0 h1:d/S70TKDneLrBhn9XvyKaKDp/UnDkU1kacVLHytECA4=
 github.com/MicahParks/jwkset v0.12.0/go.mod h1:U2oRhRaLgDCLjtpGL2GseNKGmZtLs/3O7p+OZaL5vo0=
+github.com/MicahParks/jwkset v0.13.0 h1:ovSl9YHp2c1A9NQChgm5D0YgAk94WE7EU+2+YgDU8zs=
+github.com/MicahParks/jwkset v0.13.0/go.mod h1:a9fJoa8mPy5YdnWN3X9SppgRMBKbgG9EaGKSaSRkteE=
 github.com/MicahParks/keyfunc/v3 v3.8.2 h1:eydEwk/pBAVrDIpmFfB/gkCcrp++xQ7YYXirrI2zlWE=
 github.com/MicahParks/keyfunc/v3 v3.8.2/go.mod h1:T4snFPe26GwMg45bBAdM5P6qWQyLxZHLwBhxR/9PnCs=
 github.com/MicahParks/keyfunc/v3 v3.9.2 h1:yWvqmCIWMnyp8tJFR3VmNQRBGmNRJ3cMvN9bcG9Bfbc=
@@ -65,6 +67,8 @@ github.com/netcracker/qubership-core-lib-go/v3 v3.16.0 h1:awDLA+pkvn0w6xFULibKlL
 github.com/netcracker/qubership-core-lib-go/v3 v3.16.0/go.mod h1:0TxNZhuwZtd7FfNWvW0uJyCeGbtPHQ26gcs9kdFH6sU=
 github.com/netcracker/qubership-core-lib-go/v3 v3.16.1 h1:oeQCrKmWiMxsXU71eNumQ/psG86jN0uQf1Vj90EVMrg=
 github.com/netcracker/qubership-core-lib-go/v3 v3.16.1/go.mod h1:RLxgpe4zmJqeK1M23fpr/gbGX3QW4DP2m5ETQXnfk1I=
+github.com/netcracker/qubership-core-lib-go/v3 v3.16.2 h1:y/z9plnnvidytY1ApSDQOty0Lp2JqiGAeWH98QPhm1c=
+github.com/netcracker/qubership-core-lib-go/v3 v3.16.2/go.mod h1:x2NGSiR8Jmbkuaqzn0/Uw1N1Hg3oIZEfPUNaR6naxO0=
 github.com/pbnjay/memory v0.0.0-20210728143218-7b4eea64cf58 h1:onHthvaw9LFnH4t2DcNVpwGmV9E1BkGknEliJkfwQj0=
 github.com/pbnjay/memory v0.0.0-20210728143218-7b4eea64cf58/go.mod h1:DXv8WO4yhMYhSNPKjeNKa5WY9YCIEBRbNzFFPJbWO6Y=
 github.com/pkg/errors v0.9.1 h1:FEBLx1zS214owpjy7qsBeixbURkuhQAwrK5UwLGTwt4=

@@ -1,9 +1,9 @@
 module github.com/netcracker/qubership-core-lib-go-dbaas-base-client/v3
 
-go 1.26.5
+go 1.27.0
 
 require (
-	github.com/netcracker/qubership-core-lib-go/v3 v3.16.1
+	github.com/netcracker/qubership-core-lib-go/v3 v3.16.2
 	github.com/stretchr/testify v1.12.1
 	golang.org/x/sync v0.25.0
 )
