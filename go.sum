@@ -19,6 +19,8 @@ github.com/davecgh/go-spew v1.1.1 h1:vj9j/u1bqnvCEfJOwUhtlOARqs3+rkHYY13jYWTU97c
 github.com/davecgh/go-spew v1.1.1/go.mod h1:J7Y8YcW2NihsgmVo/mv3lAwl/skON4iLHjSsI+c5H38=
 github.com/failsafe-go/failsafe-go v0.9.8 h1:NzahTEc+vg6FqCJV0Sy9mgwcaCemB81c8iSHWTF/urU=
 github.com/failsafe-go/failsafe-go v0.9.8/go.mod h1:wMKUFRbxxjWwvwhJttSiim9BaQssrlZV4lk0IwPkwUc=
+github.com/failsafe-go/failsafe-go v0.9.9 h1:UrufRz2LwvuWQHntg4xM7DaOhOhQkoYLTdF7vEV/sNw=
+github.com/failsafe-go/failsafe-go v0.9.9/go.mod h1:wMKUFRbxxjWwvwhJttSiim9BaQssrlZV4lk0IwPkwUc=
 github.com/fsnotify/fsnotify v1.10.1 h1:b0/UzAf9yR5rhf3RPm9gf3ehBPpf0oZKIjtpKrx59Ho=
 github.com/fsnotify/fsnotify v1.10.1/go.mod h1:TLheqan6HD6GBK6PrDWyDPBaEV8LspOxvPSjC+bVfgo=
 github.com/go-pkgz/expirable-cache/v3 v3.1.1 h1:ryHiSI5gBE8aJ0Jt90VFMKZxe/cosf2dZPDcUTMaHNg=
@@ -69,6 +71,8 @@ github.com/netcracker/qubership-core-lib-go/v3 v3.16.1 h1:oeQCrKmWiMxsXU71eNumQ/
 github.com/netcracker/qubership-core-lib-go/v3 v3.16.1/go.mod h1:RLxgpe4zmJqeK1M23fpr/gbGX3QW4DP2m5ETQXnfk1I=
 github.com/netcracker/qubership-core-lib-go/v3 v3.16.2 h1:y/z9plnnvidytY1ApSDQOty0Lp2JqiGAeWH98QPhm1c=
 github.com/netcracker/qubership-core-lib-go/v3 v3.16.2/go.mod h1:x2NGSiR8Jmbkuaqzn0/Uw1N1Hg3oIZEfPUNaR6naxO0=
+github.com/netcracker/qubership-core-lib-go/v3 v3.16.3 h1:+fPUMMf1YoVexs/cDVZgkH1WHsctbQQehZu1jnRyjr8=
+github.com/netcracker/qubership-core-lib-go/v3 v3.16.3/go.mod h1:xh9OFxZR3lRP3sVf4taX8N0SdzeIvpdhFgOEp/N43Dk=
 github.com/pbnjay/memory v0.0.0-20210728143218-7b4eea64cf58 h1:onHthvaw9LFnH4t2DcNVpwGmV9E1BkGknEliJkfwQj0=
 github.com/pbnjay/memory v0.0.0-20210728143218-7b4eea64cf58/go.mod h1:DXv8WO4yhMYhSNPKjeNKa5WY9YCIEBRbNzFFPJbWO6Y=
 github.com/pkg/errors v0.9.1 h1:FEBLx1zS214owpjy7qsBeixbURkuhQAwrK5UwLGTwt4=
